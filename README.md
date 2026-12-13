@@ -13,3 +13,7 @@ You can use this repository to practice using GIT and GitHUb
 ## Contrubutors
 
 The whole class.
+
+This is **bold.**
+
+This is in _italics_.
